@@ -21,5 +21,4 @@ fun day1 (lines: List<String>) {
 
     println("Day 1 part 1: $answerPart1")
     println("Day 1 part 2: $answerPart2")
-    println()
 }

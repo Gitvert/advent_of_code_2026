@@ -19,6 +19,9 @@ fun main(args: Array<String>) {
             daySolvers[i-1](readFile("day$i.txt"))
         }
 
+        println("Time taken: $timeTaken ms")
+        println()
+
         timings["day$i"] = timeTaken
     }
 

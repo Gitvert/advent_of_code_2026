@@ -36,7 +36,6 @@ fun day3 (lines: List<String>) {
 
     println("Day 3 part 1: $numSquaresWithoutRotation")
     println("Day 3 part 2: ${numSquaresWithoutRotation + numSquaresWithRotation}")
-    println()
 }
 
 fun findMatchingCorner(pos2d: Pos2d, dir: Pos2d, distance: Int): Boolean {

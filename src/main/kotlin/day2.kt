@@ -12,7 +12,6 @@ const val VIOLET = "roygbv"
 fun day2 (lines: List<String>) {
     day2part1(lines[0])
     day2part2(lines[0])
-    println()
 }
 
 fun day2part1(line: String) {
