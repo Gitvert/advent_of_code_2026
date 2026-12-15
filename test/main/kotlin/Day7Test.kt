@@ -7,7 +7,7 @@ class Day7Test {
 
     @Test
     fun should_handle_exact_coordinate() {
-        assertEquals(Pos2d(100, 50), applyInstruction("A is at 100,50"))
+        assertEquals(Pos2d(100, 50), applyInstructionForPart1("A is at 100,50"))
     }
 
     /*@Test
